@@ -3,6 +3,7 @@ Welcome to the washboard-swt wiki!
 # URLs for web widgets
 
 * https://apod.nasa.gov/apod/astropix.html
+* google tasks: https://tasks.google.com/embed/?origin=https://calendar.google.com&fullWidth=1
 
 # Local widgets:
 
